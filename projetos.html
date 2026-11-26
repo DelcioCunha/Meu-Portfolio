@@ -458,7 +458,7 @@
     <div class="campo-grid">
 
       <article class="campo-card card glow" id="campo-tomato" data-reveal>
-        <div class="campo-cover"><img src="assets/img/campo/tomato-07.jpg" alt="Fachada do restaurante Tomato Prime, no Novo Século" loading="lazy" decoding="async"><span class="tag amber">maior participação</span><img class="campo-logo-badge" src="assets/img/campo/tomato-logo.png" alt="Logotipo do restaurante Tomato" width="70" height="66" loading="lazy" decoding="async"></div>
+        <div class="campo-cover"><img class="campo-photo" src="assets/img/campo/tomato-07.jpg" alt="Fachada do restaurante Tomato Prime, no Novo Século" loading="lazy" decoding="async"><span class="tag amber">maior participação</span><img class="campo-logo-badge" src="assets/img/campo/tomato-logo.png" alt="Logotipo do restaurante Tomato" width="70" height="66" loading="lazy" decoding="async"></div>
         <div class="campo-body">
           <div class="sm-top"><b>Restaurante TOMATO</b><span class="tag">restauração</span></div>
           <p class="sm-sector">Novo Século · Luanda · 28 de outubro a 22 de novembro</p>
@@ -562,7 +562,7 @@
 .campo-grid{display:grid;grid-template-columns:minmax(0,1fr);max-width:820px;gap:1.25rem;align-items:stretch}
 .campo-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
 .campo-cover{position:relative;aspect-ratio:16/8;overflow:hidden}
-.campo-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.campo-cover>img.campo-photo{width:100%;height:100%;object-fit:cover;display:block}
 .campo-cover .tag{position:absolute;top:.75rem;left:.75rem}
 .campo-body{padding:clamp(1.1rem,2.5vw,1.6rem);display:flex;flex-direction:column;gap:.75rem;flex:1}
 .campo-body .p-actions{margin-top:auto;padding-top:.5rem}
@@ -576,7 +576,7 @@
 .case-shots .zoom img{width:100%;display:block;transition:transform .3s}
 .case-shots .zoom:hover img,.case-shots .zoom:focus-visible img{transform:scale(1.03)}
 .case-shots .zoom:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.campo-logo-badge{position:absolute;right:.75rem;bottom:.75rem;width:64px;height:auto;background:#fff;border-radius:12px;padding:6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.campo-cover .campo-logo-badge{position:absolute;right:.75rem;bottom:.75rem;width:64px !important;height:auto !important;max-width:64px;object-fit:contain;background:#fff;border-radius:12px;padding:6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .campo-rest{display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:center}
 .campo-logo{width:130px;height:auto;background:#fff;border-radius:14px;padding:10px}
 .campo-rest p{margin:.4rem 0}
